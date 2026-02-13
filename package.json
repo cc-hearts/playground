@@ -1,0 +1,18 @@
+{
+  "name": "playground-workspace",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter @playground/ant-design-playground --filter @playground/antdv-next-playground dev",
+    "dev:antd": "pnpm --filter @playground/ant-design-playground dev",
+    "dev:antdv": "pnpm --filter @playground/antdv-next-playground dev",
+    "build": "pnpm -r --filter @playground/ant-design-playground --filter @playground/antdv-next-playground build",
+    "build:antd": "pnpm --filter @playground/ant-design-playground build",
+    "build:antdv": "pnpm --filter @playground/antdv-next-playground build"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "catalog:vite"
+    }
+  }
+}

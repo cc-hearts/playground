@@ -1,0 +1,25 @@
+{
+  "name": "@playground/ant-design-playground",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "antd": "catalog:react",
+    "react": "catalog:react",
+    "react-dom": "catalog:react"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:types",
+    "@types/react": "catalog:types",
+    "@types/react-dom": "catalog:types",
+    "@vitejs/plugin-react": "catalog:pr",
+    "babel-plugin-react-compiler": "catalog:pr",
+    "typescript": "catalog:dev",
+    "vite": "catalog:vite"
+  }
+}
