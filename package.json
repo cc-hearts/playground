@@ -3,16 +3,21 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "pnpm -r --parallel --filter @playground/ant-design-playground --filter @playground/antdv-next-playground dev",
+    "dev": "pnpm -r --parallel --filter @playground/ant-design-playground --filter @playground/antdv-next-playground --filter @playground/element-plus-playground dev",
     "dev:antd": "pnpm --filter @playground/ant-design-playground dev",
     "dev:antdv": "pnpm --filter @playground/antdv-next-playground dev",
-    "build": "pnpm -r --filter @playground/ant-design-playground --filter @playground/antdv-next-playground build",
+    "dev:ep": "pnpm --filter @playground/element-plus-playground dev",
+    "build": "pnpm -r --filter @playground/ant-design-playground --filter @playground/antdv-next-playground --filter @playground/element-plus-playground build",
     "build:antd": "pnpm --filter @playground/ant-design-playground build",
-    "build:antdv": "pnpm --filter @playground/antdv-next-playground build"
+    "build:antdv": "pnpm --filter @playground/antdv-next-playground build",
+    "build:ep": "pnpm --filter @playground/element-plus-playground build"
   },
   "pnpm": {
     "overrides": {
       "vite": "catalog:vite"
     }
+  },
+  "devDependencies": {
+    "sass-embedded": "^1.99.0"
   }
 }
