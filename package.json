@@ -3,12 +3,14 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "pnpm -r --parallel --filter @playground/ant-design-playground --filter @playground/antdv-next-playground --filter @playground/element-plus-playground dev",
+    "dev": "pnpm -r --parallel --filter @playground/ant-design-playground --filter @playground/ant-design-x-playground --filter @playground/antdv-next-playground --filter @playground/element-plus-playground dev",
     "dev:antd": "pnpm --filter @playground/ant-design-playground dev",
+    "dev:antdx": "pnpm --filter @playground/ant-design-x-playground dev",
     "dev:antdv": "pnpm --filter @playground/antdv-next-playground dev",
     "dev:ep": "pnpm --filter @playground/element-plus-playground dev",
-    "build": "pnpm -r --filter @playground/ant-design-playground --filter @playground/antdv-next-playground --filter @playground/element-plus-playground build",
+    "build": "pnpm -r --filter @playground/ant-design-playground --filter @playground/ant-design-x-playground --filter @playground/antdv-next-playground --filter @playground/element-plus-playground build",
     "build:antd": "pnpm --filter @playground/ant-design-playground build",
+    "build:antdx": "pnpm --filter @playground/ant-design-x-playground build",
     "build:antdv": "pnpm --filter @playground/antdv-next-playground build",
     "build:ep": "pnpm --filter @playground/element-plus-playground build"
   },

@@ -1,12 +1,17 @@
 packages:
   - "packages/*"
 
+allowBuilds:
+  '@parcel/watcher': false
+
 catalogs:
   vue:
     "antdv-next": ^1.1.0
     "vue": ^3.5.25
 
   react:
+    "@ant-design/icons": ^6.3.4
+    "@ant-design/x": ^2.9.0
     "antd": ^6.3.0
     "react": ^19.2.0
     "react-dom": ^19.2.0
